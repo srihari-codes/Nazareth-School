@@ -1,0 +1,47 @@
+Nazareth Matriculation Higher Secondary School (Main Block — 2023) License
+
+Copyright (c) 2023-2026 srihari-codes
+
+This repository and the accompanying interactive 3D model ("Main Block - 2023",
+including `index.html` and the embedded `Main-School.glb` model) are licensed
+under the following two-tier terms:
+
+1. FULL PERMISSIONS FOR THE 2023 PASSED-OUT BATCH
+   All students and alumni of the 2023 passed-out batch of Nazareth
+   Matriculation Higher Secondary School are hereby granted full, unrestricted
+   permission, free of charge, to:
+   - View, download, and run the project and the 3D model (`Main-School.glb`)
+   - Copy, modify, merge, adapt, build upon, publish, and redistribute the
+     source and assets in any form
+
+   Subject only to keeping this copyright and license notice intact in any
+   copies or substantial portions of the project.
+
+2. VIEW-ONLY PERMISSION FOR ALL OTHERS
+   Any person or entity not belonging to the 2023 passed-out batch of Nazareth
+   Matriculation Higher Secondary School is granted a limited, non-exclusive,
+   non-transferable license solely to view and explore this project (including
+   opening `index.html` in a web browser for personal, non-commercial viewing).
+
+   Without explicit prior written permission from the copyright holder, anyone
+   outside the 2023 passed-out batch may NOT:
+   - Copy, modify, fork for redistribution, or create derivative works from this
+     project or its 3D model
+   - Extract, re-host, publish, or distribute `Main-School.glb` or any custom
+     assets/code contained herein
+   - Use any part of this project for commercial purposes
+
+3. THIRD-PARTY COMPONENTS
+   `index.html` bundles third-party open-source libraries and fonts whose
+   respective licenses continue to apply to those components:
+   - Three.js — MIT License (Copyright © 2010-2024 three.js authors)
+   - fflate — MIT License
+   - DM Sans — SIL Open Font License, Version 1.1 (Copyright 2014 The DM Sans
+     Project Authors)
+
+4. DISCLAIMER
+   THE SOFTWARE AND 3D MODEL ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE PROJECT.
